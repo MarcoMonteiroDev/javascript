@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background-color: rgb(28, 233, 233);
+        }
+    </style>
+</head>
+<body>
+    
+    <h1>Olá, mundo</h1>
+
+    <script>
+        var dinheiro = 32.59
+
+        document.write(`${dinheiro.toLocaleString("pt-BR",{style: "currency", currency:"BRL"})}<Br>`)
+        document.write(`${dinheiro.toLocaleString("pt-BR",{style: "currency", currency:"USD"})}<Br>`)
+        document.write(`${dinheiro.toLocaleString("pt-BR",{style: "currency", currency:"EUR"})}<Br>`)
+    </script>
+</body>
+</html>
